@@ -90,6 +90,7 @@ uDU6cbA4HflnGe2Zkt2PMXSitj4PsDUc8rUVNfyCBfj/mz/YjVMtVmcX
 > **Recent work**:
 >
 > * [**x**](https://github.com/dwisiswant0/x): A collection of Go hacks maintained by yours truly.
+> * [**cluede**](https://github.com/dwisiswant0/cluede): lossless, searchable memory for Claude Code.
 > * [**git-coworktree**](https://github.com/dwisiswant0/git-coworktree): git worktree, but copy-on-write on APFS, btrfs and XFS.
 > * [**mike**](https://github.com/dwisiswant0/mike): a fast and compact post-quantum non-interactive key exchange for Go.
 > * [**fasteval**](https://github.com/dwisiswant0/fasteval): A fast expression-first evaluator and raw string-template engine for Go.
